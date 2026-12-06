@@ -1,0 +1,178 @@
+Bank Token System using Queue (C++)
+Part 3 - Menu-Driven Program
+Name: ALIASGAR Roll No: 12 Div: 4 Batch: 1
+Aim
+To write a menu-driven C++ program for a simple bank token system that allows the user to issue a
+token, display all tokens, serve a customer, and exit the program.
+Code
+main.cpp - Visual Studio Code
+1 #include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int queue[10];
+7
+8 int front = 0;
+9 int rear = 0;
+10
+11 int choice;
+12
+13 do
+14 {
+15 cout << "\n\n===== BANK TOKEN SYSTEM =====";
+16 cout << "\n1. Issue Token";
+17 cout << "\n2. Display Tokens";
+18 cout << "\n3. Serve Customer";
+19 cout << "\n4. Exit";
+20
+21 cout << "\nEnter your choice: ";
+22 cin >> choice;
+23
+24 // Issue Token
+25 if (choice == 1)
+26 {
+27 cout << "\nEnter Token Number: ";
+28 cin >> queue[rear];
+29
+30 rear++;
+31
+32 cout << "Token Issued!";
+33 }
+34
+35 // Display Tokens
+36 else if (choice == 2)
+37 {
+38 cout << "\n===== WAITING CUSTOMERS =====\n";
+39
+40 for (int i = front; i < rear; i++)
+41 {
+42 cout << "Token: " << queue[i] << endl;
+43 }
+44 }
+45
+46 // Serve Customer
+47 else if (choice == 3)
+48 {
+49 if (front < rear)
+50 {
+Bank Token System using Queue (C++)
+Part 3 - Menu-Driven Program
+main.cpp (continued)
+51 cout << "\nServing Token: " << queue[front];
+52
+53 front++;
+54 }
+55 else
+56 {
+57 cout << "\nNo customers waiting!";
+58 }
+59 }
+60
+61 // Exit
+else if (choice == 4)
+62 63 {
+64 cout << "\nThank you!";
+65 }
+66
+67 else
+68 {
+69 cout << "\nInvalid Choice!";
+70 }
+71
+72 } while (choice != 4);
+73
+74 return 0;
+75 }
+Bank Token System using Queue (C++)
+Part 3 - Menu-Driven Program
+Output
+Terminal - Output
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 1
+Enter Token Number: 101
+Token Issued!
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 1
+Enter Token Number: 102
+Token Issued!
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 1
+Enter Token Number: 103
+Token Issued!
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 2
+===== WAITING CUSTOMERS =====
+Token: 101
+Token: 102
+Token: 103
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 3
+Serving Token: 101
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+Bank Token System using Queue (C++)
+Part 3 - Menu-Driven Program
+Terminal - Output (continued)
+4. Exit
+Enter your choice: 2
+===== WAITING CUSTOMERS =====
+Token: 102
+Token: 103
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 3
+Serving Token: 102
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 3
+Serving Token: 103
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 3
+No customers waiting!
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 7
+Invalid Choice!
+===== BANK TOKEN SYSTEM =====
+1. Issue Token
+2. Display Tokens
+3. Serve Customer
+4. Exit
+Enter your choice: 4
+Thank you!

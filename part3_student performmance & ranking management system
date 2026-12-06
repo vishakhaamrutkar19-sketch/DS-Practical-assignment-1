@@ -1,0 +1,60 @@
+Student Performance & Ranking Management System
+Name: ALIASGAR Roll No: 12
+Division: 4 Batch: 1
+Aim: Write a C++ program to store marks of 5 students and arrange them in descending order.
+Part 3
+Code
+main.cpp - Visual Studio Code
+1 #include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int marks[5];
+7
+8 cout << "Enter marks of 5 students:\n";
+9
+10 for (int i = 0; i < 5; i++)
+11 {
+12 cin >> marks[i];
+13 }
+14
+15 16 // Sorting in descending order
+for (int i = 0; i < 4; i++)
+17 {
+18 for (int j = 0; j < 4 - i; j++)
+19 {
+20 if (marks[j] < marks[j + 1])
+21 {
+22 int temp = marks[j];
+23
+24 marks[j] = marks[j + 1];
+25
+26 marks[j + 1] = temp;
+27 }
+28 }
+29 }
+30
+31 cout << "\nStudent Ranking based on Marks:\n";
+32
+33 for (int i = 0; i < 5; i++)
+34 {
+35 cout << marks[i] << endl;
+36 }
+37
+38 return 0;
+39 }
+Output
+TERMINAL
+Enter marks of 5 students:
+78
+92
+65
+88
+71
+Student Ranking based on Marks:
+92
+88
+78
+71
+65

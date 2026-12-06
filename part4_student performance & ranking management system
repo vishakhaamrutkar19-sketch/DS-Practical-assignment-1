@@ -1,0 +1,155 @@
+Student Performance & Ranking Management System
+Name: aliasgar Roll No: 12
+Division: 4 Batch: 1
+Part 4 (Optional)
+Aim: Write a menu-driven C++ program to add, display and search student records, and exit.
+Code
+main.cpp - Visual Studio Code
+1 #include <iostream>
+2 using namespace std;
+3
+4 int main()
+5 {
+6 int rollNo[10];
+7 int marks[10];
+8
+9 int n = 0;
+10 int choice;
+11 int searchRoll;
+12
+13 do
+14 {
+15 cout << "\n\n===== STUDENT MANAGEMENT SYSTEM =====";
+16 cout << "\n1. Add Student";
+17 cout << "\n2. Display Students";
+18 cout << "\n3. Search Student";
+19 cout << "\n4. Exit";
+20
+21 cout << "\nEnter your choice: ";
+22 cin >> choice;
+23
+24 // Add Student
+25 if (choice == 1)
+26 {
+27 cout << "\nEnter Roll Number: ";
+28 cin >> rollNo[n];
+29
+30 cout << "Enter Marks: ";
+31 cin >> marks[n];
+32
+33 n++;
+34
+35 cout << "Student Added!";
+36 }
+37
+38 // Display Students
+39 else if (choice == 2)
+40 {
+41 cout << "\n===== STUDENT RECORDS =====\n";
+42
+43 for (int i = 0; i < n; i++)
+44 {
+45 cout << "Roll Number: " << rollNo[i];
+46 cout << " Marks: " << marks[i] << endl;
+47 }
+48 }
+49
+50 // Search Student
+Code (continued)
+main.cpp - Visual Studio Code
+51 else if (choice == 3)
+52 {
+53 cout << "\nEnter Roll Number to search: ";
+54 cin >> searchRoll;
+55
+56 bool found = false;
+57
+58 for (int i = 0; i < n; i++)
+59 {
+60 if (rollNo[i] == searchRoll)
+61 {
+62 cout << "\nStudent Found!";
+63 cout << "\nRoll Number: " << rollNo[i];
+64 cout << "\nMarks: " << marks[i];
+65
+66 found = true;
+67 }
+68 }
+69
+70 if (!found)
+71 {
+72 cout << "\nStudent Not Found!";
+73 }
+74 }
+75
+76 // Exit
+else if (choice == 4)
+77 78 {
+79 cout << "\nThank you!";
+80 }
+81
+82 else
+83 {
+84 cout << "\nInvalid Choice!";
+85 }
+86
+87 } while (choice != 4);
+88
+89 return 0;
+90 }
+Output
+TERMINAL
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 1
+Enter Roll Number: 63
+Enter Marks: 85
+Student Added!
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+Output (continued)
+TERMINAL
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 1
+Enter Roll Number: 64
+Enter Marks: 91
+Student Added!
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 2
+===== STUDENT RECORDS =====
+Roll Number: 63 Marks: 85
+Roll Number: 64 Marks: 91
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 3
+Enter Roll Number to search: 63
+Student Found!
+Roll Number: 63
+Marks: 85
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 3
+Enter Roll Number to search: 70
+Student Not Found!
+===== STUDENT MANAGEMENT SYSTEM =====
+1. Add Student
+2. Display Students
+3. Search Student
+4. Exit
+Enter your choice: 4
+Thank you!

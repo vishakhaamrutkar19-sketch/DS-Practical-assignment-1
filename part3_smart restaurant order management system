@@ -1,0 +1,92 @@
+Smart Restaurant Order Management System
+Roll No: 12
+Name: aliasgar Division: 4 Batch: 1
+Aim: Write a recursive C++ program to show a restaurant menu until Exit is chosen.
+Part 3
+Code
+main.cpp - Visual Studio Code
+1 #include <iostream>
+2 using namespace std;
+3
+4 void menu()
+5 {
+6 int choice;
+7
+8 cout << "\n\n===== RESTAURANT MENU =====";
+9 cout << "\n1. Pizza";
+10 cout << "\n2. Burger";
+11 cout << "\n3. Pasta";
+12 cout << "\n4. Exit";
+13
+14 cout << "\nEnter your choice: ";
+15 cin >> choice;
+16
+17 if (choice == 1)
+18 {
+19 cout << "You selected Pizza.";
+20 menu();
+21 }
+22 else if (choice == 2)
+23 {
+24 cout << "You selected Burger.";
+25 menu();
+26 }
+27 else if (choice == 3)
+28 {
+29 cout << "You selected Pasta.";
+30 menu();
+31 }
+32 else if (choice == 4)
+33 {
+34 cout << "\nThank you!";
+35 }
+36 else
+37 {
+38 cout << "\nInvalid choice!";
+39 menu();
+40 }
+41 }
+42
+43 int main()
+44 {
+45 menu();
+46
+47 return 0;
+48 }
+Output
+TERMINAL
+===== RESTAURANT MENU =====
+1. Pizza
+2. Burger
+3. Pasta
+4. Exit
+Enter your choice: 1
+You selected Pizza.
+===== RESTAURANT MENU =====
+1. Pizza
+2. Burger
+3. Pasta
+4. Exit
+Enter your choice: 2
+You selected Burger.
+===== RESTAURANT MENU =====
+1. Pizza
+2. Burger
+3. Pasta
+4. Exit
+Enter your choice: 3
+You selected Pasta.
+===== RESTAURANT MENU =====
+1. Pizza
+2. Burger
+3. Pasta
+4. Exit
+Enter your choice: 5
+Invalid choice!
+===== RESTAURANT MENU =====
+1. Pizza
+2. Burger
+3. Pasta
+4. Exit
+Enter your choice: 4
+Thank you!

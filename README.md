@@ -1,1 +1,1 @@
-# DS-Practical-assignment-1
+# DS-PRACTICAL
